@@ -1,0 +1,7 @@
+# Arquivos sensíveis
+*.txt
+
+
+# Cache do Python
+__pycache__/
+*.pyc
